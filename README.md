@@ -96,3 +96,16 @@ This node is designed to save the image resulting from the HDR workflow, letting
 | **`compression`** | Compression level for formats that support it (like PNG). `0` = none, `9` = maximum. | `6` is a good compromise between file size and saving speed. |
 | **`force_opaque_alpha`** | For 16-bit integer formats, this forces the alpha channel to be 100% opaque. This prevents display issues (like black thumbnails) in Windows. | Leave on `true`. |
 | **`drop_alpha_on_cv2`** | If OpenCV is used as a fallback to save a PNG, this option drops the alpha channel to prevent potential errors. | Leave on `true`. |
+
+---
+<div align="center">
+
+<h3>🌟 <strong>Show Your Support</strong></h3>
+<p>If this project helped you, please consider giving it a ⭐ on GitHub!</p>
+<p><strong>Made with ❤️ for the ComfyUI community</strong></p>
+<p><strong>by Orion4D</strong></p>
+<a href="https://ko-fi.com/orion4d">
+<img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Buy Me A Coffee" height="41" width="174">
+</a>
+
+</div>
