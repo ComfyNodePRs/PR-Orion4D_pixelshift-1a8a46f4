@@ -1,6 +1,7 @@
 # Orion4D Pixel-Shift Nodes for ComfyUI
 
-This custom node pack for ComfyUI provides an advanced image processing workflow to achieve high-quality upscales with an extended dynamic range (HDR), mimicking the flexibility of a camera's RAW file.
+This custom node pack for ComfyUI provides an advanced image processing workflow to achieve high-quality upscales with an extended dynamic range (HDR), mimicking the flexibility of a camera's RAW file. 
+Note: this node will not correct AI image hallucinations, ideally it is used in the last pass from a good quality image (2000/3000px with an X2 or X4 model).
 
 <img width="1643" height="1038" alt="image" src="https://github.com/user-attachments/assets/b878d7de-5472-4710-9145-0186e73f5bb8" />
 
