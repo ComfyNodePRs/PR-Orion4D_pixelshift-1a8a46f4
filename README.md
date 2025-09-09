@@ -2,6 +2,8 @@
 
 This custom node pack for ComfyUI provides an advanced image processing workflow to achieve high-quality upscales with an extended dynamic range (HDR), mimicking the flexibility of a camera's RAW file.
 
+<img width="1643" height="1038" alt="image" src="https://github.com/user-attachments/assets/b878d7de-5472-4710-9145-0186e73f5bb8" />
+
 ## Features
 
 *   **Ensemble Super-Resolution (HDR)**: An upscaling node that uses an ensemble (pixel-shift) technique to enhance details, reduce artifacts, and improve sharpness.
